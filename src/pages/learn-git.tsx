@@ -3,7 +3,7 @@ import Tabs from '@mui/material/Tabs';
 import Tab from '@mui/material/Tab';
 import Typography from '@mui/material/Typography';
 import Box from '@mui/material/Box';
-import { Chip, Grid, Stack } from '@mui/material';
+import { Grid, Stack } from '@mui/material';
 import StagingTable from '../components/StagingTable';
 
 interface TabPanelProps {
@@ -42,7 +42,8 @@ function a11yProps(index: number) {
 export default function VerticalTabs() {
     const [value, setValue] = React.useState(0);
 
-    const handleChange = (event: React.SyntheticEvent, newValue: number) => {
+    //@ts-ignore
+    const handleChange = (event: any, newValue: number) => {
         setValue(newValue);
     };
 
