@@ -43,8 +43,8 @@ export default function VerticalTabs() {
     const [value, setValue] = React.useState(0);
 
     //@ts-ignore
-    const handleChange = (_event: React.SyntheticEvent, newValue: number) => {
-        setValue(newValue);
+    const handleChange = (newValue: string) => {
+        setValue(newValue as any);
     };
 
     return (
@@ -55,6 +55,7 @@ export default function VerticalTabs() {
                 orientation="vertical"
                 variant="scrollable"
                 value={value}
+                // @ts-ignore
                 onChange={handleChange}
                 aria-label="Vertical tabs example"
                 sx={{ borderRight: 1, borderColor: 'divider' }}
