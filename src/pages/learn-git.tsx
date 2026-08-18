@@ -43,7 +43,7 @@ export default function VerticalTabs() {
     const [value, setValue] = React.useState(0);
 
     //@ts-ignore
-    const handleChange = (_event: any, newValue: number) => {
+    const handleChange = (_event: React.SyntheticEvent, newValue: number) => {
         setValue(newValue);
     };
 
